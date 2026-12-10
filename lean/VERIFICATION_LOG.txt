@@ -1,0 +1,42 @@
+﻿=== lean --version ===
+Lean (version 4.20.0, x86_64-w64-windows-gnu, commit 77cfc4d1a4f6, Release)
+
+=== lake build ===
+Build completed successfully.
+
+=== lake env lean Sunflower/Verification.lean ===
+'Sunflower.polyEvalSpace_isMDS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.proposition7_three_petal_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.proposition20_gf4_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.lemma2_dual_mds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.lemma2_exact_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.lemma3_distinct_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.theorem4_exists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.theorem4_fixed_anchor_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.theorem4_full_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.theorem4_minimal_unique_and_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.theorem6_exists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.theorem6_sum_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.theorem6_equality_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.theorem6_four_petal_corollary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.sanity_gf4_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.sanity_gf4_two_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.sanity_zmod5_one_two_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.sanity_zmod5_two_two_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.sanity_zmod5_two_three_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.sanity_rat_d6_two_three_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.sanity_rat_d4_four_petal_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== SHA-256 Hashes ===
+B1A88FF98B9EB4F96AAF762F9D1EF0E692C9E52A80C51BBB58F3686A6F01571F  lean-toolchain
+B5FA3C67D719A310296CD7050155582FD6F010F00832BB4DD2B3124D8A1ABFB1  lakefile.lean
+FE239386BA335590CBEF98466A686AD06BBFE567DD1E73257E8268107178E796  lake-manifest.json
+3A88559F85FB4ECBD0D081B24EB987DE61F0A4143E27C463EBA686F0DE7994CB  Sunflower.lean
+F3D5A5F3D08686E1695E189D409A8329897B6E12C826CA03EC8D90A8EC9B4E11  STATUS.md
+482B1E5E11E4CB5EC8C7D30AF3A282767CEED25C0C129454169A409185DEB161  Sunflower\Defs.lean
+FC97770A679A55110FEEEC23ADD4F1F7FDD0B6EA9026DE2E83922ED86381A229  Sunflower\MDSDuality.lean
+A58A0BA327148A9D2C99784AC35B6B23458F99055F4F4C0C0DFAD8C6A2F0B03D  Sunflower\SanityChecks.lean
+8B1D86ED8148F1D987436A701AECCBB8155F78871E780AE52893202B05E97B5F  Sunflower\Theorem4.lean
+471693BACA0BFA7BC95CE7D26C00F42DA9F5082B5FE47D208CD99FC4A5DC9693  Sunflower\Theorem6.lean
+CA2E133A0F38598E7195EBF1399A682E8A1579C219D8B204E4B6CA3CDBA8A977  Sunflower\Verification.lean
+5F297AC16F5B779215BA84D30638ABEFCAB98405726A97E0837153EB1E613A47  Sunflower\Warmup.lean
